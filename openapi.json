@@ -3974,7 +3974,7 @@
           },
           "userAddress": {
             "type": "string",
-            "description": "The Solana user address associated with the request. This is only required for Solana attestations.",
+            "description": "The Solana user address associated with the request. This is only required for Solana attestations. For firm attestations, the address must be a Solana wallet registered to your account. This can be a regular wallet or a program-derived address (PDA) that your program signs with through CPI.",
             "example": "7YkSgYQ6x7uBv9E3n2Yh6mF5tQ1rZc8Lp4WsXjKd3Ha2"
           }
         },
@@ -4011,7 +4011,7 @@
           },
           "userAddress": {
             "type": "string",
-            "description": "The Solana user address associated with the request. This is only required for Solana attestations.",
+            "description": "The Solana user address associated with the request. This is only required for Solana attestations. For firm attestations, the address must be a Solana wallet registered to your account. This can be a regular wallet or a program-derived address (PDA) that your program signs with through CPI.",
             "example": "7YkSgYQ6x7uBv9E3n2Yh6mF5tQ1rZc8Lp4WsXjKd3Ha2"
           }
         },
